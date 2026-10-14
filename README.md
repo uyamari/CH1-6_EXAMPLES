@@ -2,12 +2,10 @@
 ###### TxT-B : Starting Out with C++ From Control Structures through Objects
 ```
 Using this as a playground for C++ examples.
-All example codes will be filled to the brim with comments.
+All example code will be filled to the brim with comments.
 
-This is meant to help with studying and for those who are committed to
-learning C++ alongside post-image me.
-
-Disclaimer: All coded by me. Please don't hit me with a copyright.
+This is meant to help with studying and for those who are
+committed to learning C++ alongside post-image me.
 ```
 ## [1-6]
 ###### Listing the chapters with the intention of referencing.
